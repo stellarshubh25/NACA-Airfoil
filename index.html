@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>NACA Airfoil Tool</title>
+</head>
+<body>
+  <h1>NACA Airfoil Tool</h1>
+  <label>NACA code <input id="code" value="2412" maxlength="4"></label>
+  <label>Chord (mm) <input id="chord" type="number" value="200"></label>
+  <button id="draw">Draw</button>
+  <button id="export">Export for SolidWorks</button>
+  <div id="plot"></div>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
